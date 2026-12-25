@@ -1,0 +1,4 @@
+# Supabase CLI 部署 Edge Function 時使用
+# verify_jwt 關閉，是因為函式自己會向資料庫確認呼叫者是不是擁有者
+[functions.organize]
+verify_jwt = false
